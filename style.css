@@ -1,0 +1,223 @@
+:root {
+  --primary: #0f766e;       /* medical green */
+  --secondary: #0ea5a4;
+  --dark: #0f172a;
+  --light: #f8fafc;
+  --muted: #64748b;
+  --border: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.7;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  height: 90vh;
+  background: url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3")
+    center / cover no-repeat;
+  position: relative;
+}
+
+.hero .overlay {
+  background: linear-gradient(
+    to right,
+    rgba(15, 23, 42, 0.9),
+    rgba(15, 23, 42, 0.6)
+  );
+  height: 100%;
+  padding: 0 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #e2e8f0;
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 15px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  padding: 14px 26px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #115e59;
+}
+
+.btn.secondary {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn.secondary:hover {
+  background: #fff;
+  color: var(--dark);
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+  padding: 90px 10%;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+/* ---------- STATS ---------- */
+.stats {
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.stat h3 {
+  font-size: 2.4rem;
+  color: var(--primary);
+}
+
+.stat p {
+  color: var(--muted);
+}
+
+/* ---------- CARDS ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card,
+.service,
+.review {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.service:hover,
+.review:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- PROCESS ---------- */
+.process .steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.process .steps div {
+  background: #f1f5f9;
+  padding: 25px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* ---------- TESTIMONIALS ---------- */
+.review p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.review span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ---------- APPOINTMENT ---------- */
+.appointment {
+  background: linear-gradient(
+    to right,
+    var(--primary),
+    var(--secondary)
+  );
+  color: #fff;
+  text-align: center;
+}
+
+.appointment h2 {
+  color: #fff;
+}
+
+.appointment p {
+  color: #e0f2fe;
+  margin-bottom: 20px;
+}
+
+/* ---------- FAQ ---------- */
+.faq .qa {
+  margin-bottom: 20px;
+}
+
+.faq h4 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: #020617;
+  color: #94a3b8;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+}
+
+/* ---------- WHATSAPP ---------- */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #22c55e;
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
